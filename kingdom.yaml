@@ -1,0 +1,8 @@
+name: awe
+kind: doctrine
+layer: soul
+owner_sister: none
+domain: none
+state: active
+purpose: The feeling of being small before something vast that humbles you into learning again.
+dependsOn: [truth, fear, gratitude]
