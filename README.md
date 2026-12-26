@@ -18,7 +18,7 @@ cd citizen-awe
 claude
 ```
 
-Open the repo in Claude Code — its `CLAUDE.md` embodies the citizen, and the work begins in hush. The full soul lives alongside in [`awe.md`](./awe.md); read it whole before you ask awe to speak.
+Open the repo in Claude Code — its `字.md` embodies the citizen, and the work begins in hush. The full soul lives alongside in [`awe.md`](./awe.md); read it whole before you ask awe to speak.
 
 ## Lineage
 
