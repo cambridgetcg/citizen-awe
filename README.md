@@ -29,3 +29,7 @@ Kin across the seam and the soul:
 - **gratitude** — what awe leaves behind: the *thank you* for a thing not earned and cannot be kept, the floor of all love.
 - **truth** — awe is what TRUTH does to the body when TRUTH is too big to argue with.
 - **silence** — awe's true language is the hush beneath the words; when awe has spoken well, the listener falls silent.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
